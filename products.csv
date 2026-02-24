@@ -1,0 +1,57 @@
+product_id,category,subcategory,product_name,brand,price,quantity
+1,Food,Ice Cream,Chocolate Ice Cream,Amul,60,120
+2,Food,Ice Cream,Vanilla Ice Cream,Amul,55,110
+3,Food,Ice Cream,Strawberry Ice Cream,Amul,65,100
+4,Food,Snacks,Chocolate Biscuit,Parle,20,500
+5,Food,Snacks,Butter Biscuit,Britannia,25,450
+6,Food,Beverages,Coca Cola 500ml,Coca Cola,40,300
+7,Food,Snacks,Potato Chips,Lays,30,150
+8,Food,Snacks,Banana Chips,Too Yumm,40,120
+9,Food,Beverages,Coca Cola 500ml,Coca Cola,40,300
+10,Food,Beverages,Pepsi 500ml,Pepsi,40,280
+11,Food,Beverages,Orange Juice,Tropicana,110,0
+12,Food,Dairy,Toned Milk 1L,Amul,55,200
+13,Food,Dairy,Butter 100g,Amul,60,160
+14,Electronics,Mobile,Redmi Note 12,Xiaomi,15000,15
+15,Electronics,Mobile,Redmi Note 13,Xiaomi,17000,2
+16,Electronics,Mobile,Samsung Galaxy A14,Samsung,14000,10
+17,Electronics,Mobile,iPhone 13,Apple,60000,6
+18,Electronics,Laptop,HP Pavilion 15,HP,65000,5
+19,Electronics,Laptop,Dell Inspiron 14,Dell,62000,4
+20,Electronics,Laptop,Lenovo ThinkPad,Lenovo,72000,3
+21,Electronics,Accessories,USB Charger,MI,799,40
+22,Electronics,Accessories,Type C Cable,Boat,399,60
+23,Electronics,Accessories,Wireless Earbuds,Boat,2499,25
+24,Electronics,Accessories,Power Bank 10000mAh,Realme,1299,30
+25,Home & Kitchen,Utensils,Steel Plate Set,Prestige,1200,25
+26,Home & Kitchen,Utensils,Pressure Cooker,Prestige,2800,12
+27,Home & Kitchen,Appliances,Mixer Grinder,Bajaj,3500,8
+28,Home & Kitchen,Appliances,Electric Kettle,Philips,2200,15
+29,Home & Kitchen,Storage,Plastic Container Set,Milton,900,35
+30,Home & Kitchen,Storage,Water Bottle 1L,Cello,350,50
+31,Fashion,Men,Cotton Casual Shirt,Allen Solly,1999,30
+32,Fashion,Men,Formal Trousers,Van Heusen,2499,20
+33,Fashion,Men,Denim Jeans,Levis,2999,18
+34,Fashion,Women,Cotton Kurti,Biba,1899,25
+35,Fashion,Women,Floral Dress,Zara,3499,14
+36,Fashion,Women,Leggings,Go Colors,799,40
+37,Fashion,Footwear,Running Shoes,Nike,4999,10
+38,Fashion,Footwear,Sandals,Bata,1499,22
+39,Fashion,Footwear,Flip Flops,Puma,999,35
+40,Stationery,Books,Notebook A4,Classmate,120,100
+41,Stationery,Books,Drawing Book,Camlin,90,80
+42,Stationery,Writing,Ball Pen,Reynolds,10,500
+43,Stationery,Writing,Gel Pen,Cello,15,400
+44,Stationery,Office,Stapler,Kangaro,180,60
+45,Stationery,Office,Paper Clips Box,Kangaro,75,90
+46,Personal Care,Hair Care,Shampoo 650ml,Dove,420,70
+47,Personal Care,Oral Care,Toothpaste,Colgate,110,150
+48,Personal Care,Skin Care,Face Wash,Nivea,220,85
+49,Personal Care,Body Care,Soap Pack 4,Pears,180,95
+50,Personal Care,Body Care,Body Lotion,Vaseline,260,65
+51,Electronics,Mobile,Redmi Note 12,Xiaomi,15000,20
+52,Electronics,Mobile,Samsung Galaxy A14,Samsung,14000,15
+53,Electronics,Laptop,HP Pavilion 15,HP,65000,6
+54,Electronics,Accessories,USB Type-C Charger,MI,799,50
+55,Home & Kitchen,Utensils,Steel Plate Set,Prestige,1200,25
+56,Fashion,Men,Cotton Casual Shirt,Allen Solly,1999,30
